@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979850831277",
+    "restype": "watchface",
+    "name": "赤移",
+    "description": "让时间穿过一道流动的光。\n\n以光学折射与液体分界面为灵感，浅珊瑚粉与深勃艮第红交汇出克制的双重色彩空间。8 秒无缝循环的高饱和朱红光带缓缓起伏，分界波扫过窄体时间数字时，明暗在黑樱桃红与暖象牙白之间自然反转，并伴随轻微的局部失焦折射。内置低功耗纯黑细描边 AOD 息屏显示，适配 Redmi Watch 6 及小米手环 9 / 10 / 11 / 9 Pro / 10 Pro 共六款设备。",
+    "preview": [
+      "media/03_详情图_动效_3x2.webp",
+      "media/05_详情图_AOD息屏_3x2.jpg",
+      "media/04_详情图_型号适配_3x2.jpg"
+    ],
+    "icon": "media/01_图标_1x1.png",
+    "cover": "media/02_主图_3x2.jpg",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Watch6.face",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band10Pro.face",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band9.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Redshift-Band9Pro.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
